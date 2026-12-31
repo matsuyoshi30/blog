@@ -3,7 +3,7 @@ baseurl = "https://blog.matsuyoshi30.net/"
 languageCode = "ja-jp"
 title = "memoyoshi"
 theme = "harbor"
-paginate = 5
+pagination.pagerSize = 5
 hasCJKLanguage = true
 
 [params]
@@ -17,7 +17,7 @@ hasCJKLanguage = true
   height = 50
   alt = "Logo"
 
-[Author]
+[params.author]
   name = "matsuyoshi30"
 
 [permalinks]
