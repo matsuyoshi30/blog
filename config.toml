@@ -1,6 +1,6 @@
 # Site settings
 baseurl = "https://blog.matsuyoshi30.net/"
-languageCode = "ja-jp"
+locale = "ja-JP"
 title = "memoyoshi"
 theme = "harbor"
 pagination.pagerSize = 5
